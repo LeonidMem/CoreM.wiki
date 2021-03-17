@@ -6,3 +6,4 @@
 5. [Raycast (Луч взгляда игрока)](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast-(Луч-взгляда-игрока))
 6. [Подсчёт сущностей](https://github.com/LeonidMem/CoreM/wiki/6.-Подсчёт-сущностей)
 7. [Постоянные и временные таймеры](https://github.com/LeonidMem/CoreM/wiki/7.-Постоянные-и-временные-таймеры)
+8. [События](https://github.com/LeonidMem/CoreM/wiki/8.-События)
