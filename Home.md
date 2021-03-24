@@ -8,4 +8,4 @@
 7. [Таймеры](https://github.com/LeonidMem/CoreM/wiki/7.-Таймеры)
 8. [События](https://github.com/LeonidMem/CoreM/wiki/8.-События)
 8.1. [Серверные события](https://github.com/LeonidMem/CoreM/wiki/8.1.-Серверные-события)
-9. [Серверные функции](https://github.com/LeonidMem/CoreM/wiki/9.-Серверные функции)
+9. [Серверные функции](https://github.com/LeonidMem/CoreM/wiki/9.-Серверные-функции)
