@@ -17,3 +17,4 @@
 * [События](https://github.com/LeonidMem/CoreM/wiki/8.-События)
 * [Серверные события](https://github.com/LeonidMem/CoreM/wiki/8.1.-Серверные-события)
 * [Серверные функции](https://github.com/LeonidMem/CoreM/wiki/9.-Серверные-функции)
+* [Канал связи со Spigot](https://github.com/LeonidMem/CoreM/wiki/10.-Канал-связи-со-Spigot)
