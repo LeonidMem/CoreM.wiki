@@ -1,10 +1,19 @@
+## Зачем нужен CoreM?
+
+**CoreM** - это один из самых мощных инструментов для работы с датапаками.
+
+В нём есть не только **поддержка огромного количества тегов**, список которых есть на главной странице, или **кастомного верстака**, как может показаться на первый взгляд. **Одной из главных фишек** является **работа с событиями, как на Spigot** _(почти)_. Конечно, придётся устанавливать для этого ещё и **плагин на сервер**, но это того стоит!
+
+В данной документации **Вы сможете узнать обо всех аспектах работы ядра**. В случае, если Вы найдёте какую-то ошибку, то смело делайте pull request, который я точно рассмотрю!
+
 ## Оглавление:
-1. [Важные константы](https://github.com/LeonidMem/CoreM/wiki/1.-Важные-константы)
-2. [Рецепты](https://github.com/LeonidMem/CoreM/wiki/2.-Рецепты)
-3. [Рандом](https://github.com/LeonidMem/CoreM/wiki/3.-Рандом)
-4. [Математические функции](https://github.com/LeonidMem/CoreM/wiki/4.-Математические-функции)
-5. [Raycast (Луч взгляда игрока)](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast-(Луч-взгляда-игрока))
-6. [Подсчёт сущностей](https://github.com/LeonidMem/CoreM/wiki/6.-Подсчёт-сущностей)
-7. [Таймеры](https://github.com/LeonidMem/CoreM/wiki/7.-Таймеры)
-8. [События](https://github.com/LeonidMem/CoreM/wiki/8.-События)/[Серверные события](https://github.com/LeonidMem/CoreM/wiki/8.1.-Серверные-события)
-9. [Серверные функции](https://github.com/LeonidMem/CoreM/wiki/9.-Серверные-функции)
+* [Введение](https://github.com/LeonidMem/CoreM/wiki)
+* [Важные константы](https://github.com/LeonidMem/CoreM/wiki/1.-Важные-константы)
+* [Рецепты](https://github.com/LeonidMem/CoreM/wiki/2.-Рецепты) _(временно неактуально)_
+* [Математические функции](https://github.com/LeonidMem/CoreM/wiki/4.-Математические-функции)
+* [Raycast (Луч взгляда сущности)](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast-(Луч-взгляда-сущности))
+* [Подсчёт сущностей](https://github.com/LeonidMem/CoreM/wiki/6.-Подсчёт-сущностей)
+* [Таймеры](https://github.com/LeonidMem/CoreM/wiki/7.-Таймеры)
+* [События](https://github.com/LeonidMem/CoreM/wiki/8.-События)
+* [Серверные события](https://github.com/LeonidMem/CoreM/wiki/8.1.-Серверные-события)
+* [Серверные функции](https://github.com/LeonidMem/CoreM/wiki/9.-Серверные-функции)
