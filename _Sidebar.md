@@ -2,7 +2,7 @@
 * [Важные константы](https://github.com/LeonidMem/CoreM/wiki/1.-Важные-константы)
 * [Рецепты](https://github.com/LeonidMem/CoreM/wiki/2.-Рецепты) _(временно неактуально)_
 * [Математические функции](https://github.com/LeonidMem/CoreM/wiki/4.-Математические-функции)
-* [Raycast (Луч взгляда сущности)](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast-(Луч-взгляда-игрока))
+* [Raycast (Луч взгляда сущности)](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast-(Луч-взгляда-сущности))
 * [Подсчёт сущностей](https://github.com/LeonidMem/CoreM/wiki/6.-Подсчёт-сущностей)
 * [Таймеры](https://github.com/LeonidMem/CoreM/wiki/7.-Таймеры)
 * [События](https://github.com/LeonidMem/CoreM/wiki/8.-События)
