@@ -34,6 +34,7 @@ In this documentation **you can discover all aspects of CoreM**. If you find the
 ## Оглавление:
 * [Константы и теги](https://github.com/LeonidMem/CoreM/wiki/1.-Константы-и-теги)
 * [Рецепты](https://github.com/LeonidMem/CoreM/wiki/2.-Рецепты) _(временно неактуально)_
+* [Рандом](https://github.com/LeonidMem/CoreM/wiki/3.-Рандом)
 * [Математические функции](https://github.com/LeonidMem/CoreM/wiki/4.-Математические-функции)
 * [Raycast (Луч взгляда сущности)](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast-(Луч-взгляда-сущности))
 * [Подсчёт сущностей](https://github.com/LeonidMem/CoreM/wiki/6.-Подсчёт-сущностей)
