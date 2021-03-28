@@ -1,5 +1,5 @@
-* [Введение](https://github.com/LeonidMem/CoreM/wiki)
-* [Важные константы](https://github.com/LeonidMem/CoreM/wiki/1.-Важные-константы)
+* [Home](https://github.com/LeonidMem/CoreM/wiki)
+* [Константы и теги](https://github.com/LeonidMem/CoreM/wiki/1.-Константы-и-теги)
 * [Рецепты](https://github.com/LeonidMem/CoreM/wiki/2.-Рецепты) _(временно неактуально)_
 * [Математические функции](https://github.com/LeonidMem/CoreM/wiki/4.-Математические-функции)
 * [Raycast (Луч взгляда сущности)](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast-(Луч-взгляда-сущности))
