@@ -13,6 +13,7 @@ In this documentation **you can discover all aspects of CoreM**. If you find the
 ## Contents:
 * [Constants and tags](https://github.com/LeonidMem/CoreM/wiki/1.-Constants-and-tags)
 * [Recipes](https://github.com/LeonidMem/CoreM/wiki/2.-Recipes) _(temporarily out of date)_
+* [Random](https://github.com/LeonidMem/CoreM/wiki/3.-Random)
 * [Math functions](https://github.com/LeonidMem/CoreM/wiki/4.-Math-functions)
 * [Raycast](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast)
 * [Counting entities](https://github.com/LeonidMem/CoreM/wiki/6.-Counting-кentities)
