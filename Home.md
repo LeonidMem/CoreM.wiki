@@ -11,6 +11,16 @@ It supports not only **a lot of tags** _(you can find the list of this on the ho
 In this documentation **you can discover all aspects of CoreM**. If you find the mistake, then make pull request!
 
 ## Contents:
+* [Constants and tags](https://github.com/LeonidMem/CoreM/wiki/1.-Constants-and-tags)
+* [Recipes](https://github.com/LeonidMem/CoreM/wiki/2.-Recipes) _(temporarily out of date)_
+* [Math functions](https://github.com/LeonidMem/CoreM/wiki/4.-Math-functions)
+* [Raycast](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast)
+* [Counting entities](https://github.com/LeonidMem/CoreM/wiki/6.-Counting-кentities)
+* [Timers](https://github.com/LeonidMem/CoreM/wiki/7.-Timers)
+* [Events](https://github.com/LeonidMem/CoreM/wiki/8.-Events)
+* [Server events](https://github.com/LeonidMem/CoreM/wiki/8.1.-Server-events)
+* [Server functions](https://github.com/LeonidMem/CoreM/wiki/9.-Server-functions)
+* [Link with Spigot](https://github.com/LeonidMem/CoreM/wiki/10.-Link-with-Spigot)
 
 ## [RU] Зачем нужен CoreM?
 
