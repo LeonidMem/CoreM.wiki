@@ -1,6 +1,6 @@
 # Choose language:
 - [EN](https://github.com/LeonidMem/CoreM/wiki#en-why-do-you-need-corem)
-- [RU](https://github.com/LeonidMem/CoreM/wiki#ru-зачем-нужен-corem)
+- [RU](https://github.com/LeonidMem/CoreM/wiki#ru-Зачем-нужен-corem)
 
 ## [EN] Why do you need CoreM?
 
