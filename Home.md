@@ -1,4 +1,18 @@
-## Зачем нужен CoreM?
+# Choose language:
+- [EN]()
+- [RU]()
+
+## [EN] Why do you need CoreM?
+
+**CoreM** is powerful tool to your datapacks!
+
+It supports not only **a lot of tags** _(you can find the list of this on the home page)_ or **custom workbench**, but **events and spigot**. Yes, you will need to **download plugin**, but it's worth!
+
+In this documentation **you can discover all aspects of CoreM**. If you find the mistake, then make pull request!
+
+## Contents:
+
+## [RU] Зачем нужен CoreM?
 
 **CoreM** - это один из самых мощных инструментов для работы с датапаками.
 
@@ -7,7 +21,7 @@
 В данной документации **Вы сможете узнать обо всех аспектах работы ядра**. В случае, если Вы найдёте какую-то ошибку, то смело делайте pull request, который я точно рассмотрю!
 
 ## Оглавление:
-* [Важные константы](https://github.com/LeonidMem/CoreM/wiki/1.-Важные-константы)
+* [Константы и теги](https://github.com/LeonidMem/CoreM/wiki/1.-Константы-и-теги)
 * [Рецепты](https://github.com/LeonidMem/CoreM/wiki/2.-Рецепты) _(временно неактуально)_
 * [Математические функции](https://github.com/LeonidMem/CoreM/wiki/4.-Математические-функции)
 * [Raycast (Луч взгляда сущности)](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast-(Луч-взгляда-сущности))
