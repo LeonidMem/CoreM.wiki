@@ -6,7 +6,7 @@
 
 **CoreM** is powerful tool to your datapacks!
 
-It supports not only **a lot of tags** _(you can find the list of this on the home page)_ or **custom workbench**, but **events and spigot**. Yes, you will need to **download plugin**, but it's worth!
+It supports not only **a lot of tags** _(you can find the list of this on the home page)_ or **custom workbench**, but **events and Spigot**. Yes, you will need to **download plugin**, but it's worth!
 
 In this documentation **you can discover all aspects of CoreM**. If you find the mistake, then make pull request!
 
