@@ -16,7 +16,7 @@ In this documentation **you can discover all aspects of CoreM**. If you find the
 * [Random](https://github.com/LeonidMem/CoreM/wiki/3.-Random)
 * [Math functions](https://github.com/LeonidMem/CoreM/wiki/4.-Math-functions)
 * [Raycast](https://github.com/LeonidMem/CoreM/wiki/5.-Raycast)
-* [Counting entities](https://github.com/LeonidMem/CoreM/wiki/6.-Counting-кentities)
+* [Counting entities](https://github.com/LeonidMem/CoreM/wiki/6.-Counting-entities)
 * [Timers](https://github.com/LeonidMem/CoreM/wiki/7.-Timers)
 * [Events](https://github.com/LeonidMem/CoreM/wiki/8.-Events)
 * [Server events](https://github.com/LeonidMem/CoreM/wiki/8.1.-Server-events)
